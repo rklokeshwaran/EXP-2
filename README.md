@@ -11,16 +11,13 @@
 To conduct the open circuit and load test on a D.C. shunt generator and to obtain its open circuit (OCC) and load characteristics.
 
 ## APPARATUS REQUIRED
-
-| S. No. | Apparatus | Range | Type | Quantity |
-|:---:|:---:|:---:|:---:|:---:|
-| 1 | Voltmeter | (0–300) V | MC | 1 |
-| 2 | Ammeter | (0–2.5) A | MC | 1 |
-| 3 | Ammeter | (0–5) A | MC | 1 |
-| 4 | Rheostat | — | Wire wound | 1 |
-| 5 | Rheostat | — | Wire wound | 1 |
-| 6 | Connecting wires | — | — | As required |
-| 7 | Virtual Lab (IIT Roorkee) | — | Online simulator | 1 |
+Voltmeter
+Ammeter 
+Ammeter 
+Rheostat
+Rheostat
+Connecting wires
+Virtual Lab (IIT Roorkee) 
 
 ## FUSE RATING CALCULATION (FIELD AND ARMATURE)
 
@@ -95,14 +92,13 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 | |12.7|	|176|
+|2|	|11|	|179|
+|3|	|10.2|	|184|
+|4|	|5.5|	|200|
+|5|	|3.2|	|208|
+|6|	|2.8|	|212 |
+
 
 ## FORMULA
 

@@ -92,13 +92,12 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | |12.7|	|176|
-|2|	|11|	|179|
-|3|	|10.2|	|184|
-|4|	|5.5|	|200|
-|5|	|3.2|	|208|
-|6|	|2.8|	|212 |
-
+1|	12.7|	176|
+2|	11	|179|
+3|	10.2|	184|
+4	|5.5|	200|
+5|	3.2|	208|
+6	|2.8	|212|
 
 ## FORMULA
 
